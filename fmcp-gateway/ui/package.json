@@ -1,0 +1,30 @@
+{
+  "name": "fmcp-gateway-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Admin UI for the FastMCP-core MCP gateway control-plane API",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@refinedev/antd": "^5.43.1",
+    "@refinedev/core": "^4.57.1",
+    "@refinedev/react-router": "^1.0.1",
+    "@refinedev/simple-rest": "^5.0.10",
+    "antd": "^5.21.6",
+    "oidc-client-ts": "^3.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router": "^7.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.5"
+  }
+}
